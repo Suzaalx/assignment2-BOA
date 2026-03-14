@@ -1,0 +1,14 @@
+# Rust
+starter-code/target/
+Cargo.lock
+
+# Build artifacts
+*.run
+*.o
+*.a
+starter-code/test/*.s
+
+# IDE / OS
+.DS_Store
+*.swp
+*.swo
